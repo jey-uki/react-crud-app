@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { getUsers, deleteUser } from "../api/userApi";
+import { getUsers, deleteUser } from "../../api/userApi";
 
 function UserList() {
   const [users, setUsers] = useState([]);
@@ -27,7 +27,7 @@ function UserList() {
       <Link to="/users/new" className="btn">
         + NewUser
       </Link>
-      <table border="1" width="100%" style={{ margin: "20px auto"}}>
+      <table border="1" width="100%" style={{ margin: "20px auto" }}>
         <thead>
           <tr>
             <th>#</th>

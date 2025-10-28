@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { getUserById } from "../api/userApi";
+import { getUserById } from "../../api/userApi";
 
 function UserView() {
   const { id } = useParams();

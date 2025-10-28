@@ -1,8 +1,8 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import "./App.css";
-import UserList from "./components/UserList";
-import UserForm from "./components/UserForm";
-import UserView from "./components/UserView";
+import UserList from "./pages/users/UserList";
+import UserForm from "./pages/users/UserForm";
+import UserView from "./pages/users/UserView";
 
 function App() {
   return (
