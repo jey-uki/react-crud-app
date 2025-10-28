@@ -3,6 +3,7 @@ import "./App.css";
 import UserList from "./pages/users/UserList";
 import UserForm from "./pages/users/UserForm";
 import UserView from "./pages/users/UserView";
+import UserModal from "./pages/UserModal";
 
 function App() {
   return (
@@ -13,6 +14,8 @@ function App() {
         <Route path="/users/new" element={<UserForm />} />
         <Route path="/users/:id/edit" element={<UserForm />} />
         <Route path="/users/:id" element={<UserView />} />
+
+        <Route path="/user-modal" element={<UserModal />} />
       </Routes>
     </>
   );
